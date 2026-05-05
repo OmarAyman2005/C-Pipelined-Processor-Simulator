@@ -1,7 +1,0 @@
-{
-    "files.associations": {
-        "pipeline.h": "c",
-        "stdlib.h": "c",
-        "registers.h": "c"
-    }
-}
